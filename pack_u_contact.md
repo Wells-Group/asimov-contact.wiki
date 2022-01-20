@@ -9,6 +9,8 @@ Evaluate u on opposite surface at quadrature points of current surface
 * _facet_maps
 * _qp_phys - quadrature points on physical facets
 * _qp_ref_facet - quadrature points on reference facet, only need number of points
+* _facet_to_cells - maps facet index to [cell, local_facet] 
+* _V->element()->block_size(); - the block size 
 
 # Changes needed for variable gap
 * _qp_phys computed on updated geometry
